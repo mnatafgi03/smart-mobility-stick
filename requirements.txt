@@ -1,0 +1,4 @@
+pyserial
+gpsd-py3
+twilio
+requests
